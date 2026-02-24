@@ -130,7 +130,7 @@ export default function App() {
           <div className="md:text-right animate-in fade-in slide-in-from-right-4 duration-500 delay-500">
             <h3 className="font-black text-slate-800 dark:text-white uppercase text-xs tracking-widest mb-4">Developed By</h3>
             <p className="text-blue-600 dark:text-blue-400 text-sm font-black hover:scale-105 transition-transform duration-300">Satyam Kumar Kapri</p>
-            <p className="text-violet-800 dark:text-red-400 text-sm font-bold hover:scale-105 transition-transform duration-300">Rishika Athchara</p>
+            <p className="text-blue-950 dark:text-red-400 text-sm font-bold hover:scale-105 transition-transform duration-300">Rishika Athchara</p>
             <p className="text-slate-500 dark:text-slate-400 text-sm font-bold hover:scale-105 transition-transform duration-300">Uzair Ahmed</p>
           </div>
         </div>
